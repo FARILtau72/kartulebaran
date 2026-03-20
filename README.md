@@ -1,37 +1,45 @@
 # Kartu Ucapan Lebaran 2026
 
-Kartu ucapan digital **Hari Raya Idul Fitri 1447 H / 2026** yang interaktif dengan desain _asymmetrical glassmorphism_, efek 3D gyroscope, animasi partikel, dan fitur personalisasi nama dinamis melalui URL.
+Kartu ucapan digital **Hari Raya Idul Fitri 1447 H / 2026** dengan desain pastel modern, efek partikel, animasi 3D, dan fitur personalisasi lewat URL. Sudah ada 3 halaman (cover, kartu, THR) serta form update konten.
 
 > تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ
 
 ## Fitur
 
-- **Glassmorphism Design** — Desain kartu kaca modern dengan efek blur, gradient, dan border halus.
-- **Animasi Partikel** — Latar belakang dipenuhi partikel bintang emas yang bergerak secara dinamis menggunakan Canvas API.
-- **3D Gyroscope / Mouse Tracking** — Kartu merespons gerakan mouse (desktop) dan sensor gyroscope (mobile) untuk efek 3D yang imersif.
-- **Animasi Ketupat** — Tombol buka berbentuk ketupat SVG dengan animasi eksplosi saat diklik.
-- **Flash Transition** — Efek transisi flash putih yang dramatis saat membuka kartu.
-- **Personalisasi via URL** — Nama pengirim dan penerima dapat dikustomisasi melalui URL parameter.
-- **Generate & Copy Link** — Fitur bawaan untuk membuat link personal dan langsung menyalinnya ke clipboard.
-- **Responsive Design** — Tampilan optimal di semua ukuran layar (mobile, tablet, desktop).
-- **Font Kustom** — Menggunakan Google Fonts: _Poppins_ untuk teks umum dan _Amiri_ untuk teks Arab.
+- **Desain Pastel Modern** — Nuansa pastel dengan glassmorphism lembut dan efek glow.
+- **Animasi Partikel** — Latar belakang partikel dinamis memakai Canvas API.
+- **3D Gyroscope / Mouse Tracking** — Kartu merespons gerakan mouse (desktop) dan sensor gyroscope (mobile).
+- **Animasi Ketupat** — Tombol buka berbentuk ketupat SVG dengan animasi saat diklik.
+- **Flash Transition** — Efek flash saat membuka kartu.
+- **3 Halaman** — Cover, kartu ucapan, dan halaman THR.
+- **Personalisasi via URL** — Nama, pesan, headline THR, link QRIS, dan nomor bisa diatur lewat URL.
+- **Generate & Copy Link** — Form untuk bikin link personal lalu otomatis disalin.
+- **Tombol Bagikan** — Share link (Web Share API + fallback copy).
+- **Responsive Design** — Enak di mobile sampai desktop.
+- **Font Kustom** — Menggunakan Google Fonts: _Plus Jakarta Sans_, _Fraunces_, dan _Amiri_.
 
 ## Demo
 
-**Live Preview:** [https://wafarifki.github.io/Kartu-Ucapan-Lebaran-2026/](https://wafarifki.github.io/Kartu-Ucapan-Lebaran-2026/)
+**Live Preview:** (isi sesuai link deploy kamu)
 
 ### Contoh URL dengan Personalisasi
 
 ```
-https://wafarifki.github.io/Kartu-Ucapan-Lebaran-2026/?dari=Wafa&kepada=Keluarga%20Bekasi
+index.html?dari=Faril&kepada=Keluarga%20Bekasi
 ```
 
 ### Parameter URL yang Tersedia
 
-| Parameter | Alias          | Keterangan          |
-| --------- | -------------- | ------------------- |
-| `dari`    | `nama`, `from` | Nama pengirim kartu |
-| `kepada`  | `to`           | Nama penerima kartu |
+| Parameter      | Alias                 | Keterangan                       |
+| -------------- | --------------------- | -------------------------------- |
+| `dari`         | `nama`, `from`        | Nama pengirim kartu              |
+| `kepada`       | `to`                  | Nama penerima kartu              |
+| `judul`        | `title`               | Judul ucapan di kartu            |
+| `pesan`        | `message`             | Pesan utama di kartu             |
+| `thr_headline` | `thrTitle`            | Headline THR                     |
+| `thr_pesan`    | `thrMessage`          | Pesan THR                        |
+| `thr_qr`       | `qris`                | Link gambar QRIS                 |
+| `thr_nomor`    | `nomor`               | Nomor/ID THR                     |
 
 ## Struktur Folder
 
@@ -61,7 +69,7 @@ Kartu-Ucapan-Lebaran-2026/
 | **JavaScript**      | Logika interaksi, Canvas API, gyroscope     |
 | **Tailwind CSS v4** | Utility-first styling (via CDN)             |
 | **jQuery 3.7.1**    | Manipulasi DOM & event handling             |
-| **Google Fonts**    | Font Poppins & Amiri                        |
+| **Google Fonts**    | Plus Jakarta Sans, Fraunces, Amiri          |
 | **Canvas API**      | Animasi partikel latar belakang             |
 
 ## Tata Cara Instalasi Sendiri
@@ -69,7 +77,7 @@ Kartu-Ucapan-Lebaran-2026/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/wafarifki/Kartu-Ucapan-Lebaran-2026.git
+git clone https://github.com/FARILtau72/Kartu-Ucapan-Lebaran-2026.git
 ```
 
 ### 2. Buka di Browser
@@ -86,7 +94,7 @@ index.html?dari=NamaMu&kepada=NamaTeman
 
 ### 4. Bagikan
 
-Klik tombol **"Buat Versi Kamu"** di pojok kanan bawah, masukkan nama pengirim & penerima, lalu klik **"Buat & Salin Link"** untuk menyalin link yang sudah dipersonalisasi.
+Klik tombol **"Update Pesan"** di pojok kanan bawah, isi konten, lalu klik **"Simpan & Salin Link"** untuk menyalin link personal.
 
 ## Kustomisasi
 
@@ -98,10 +106,14 @@ Untuk mengubah konten atau tampilan kartu, edit file berikut:
 
 ## Author
 
-**Wafa Rifqi Anafin**
+**Faril Putra Pratama**
 
-- Website: [wafarifki.com](https://wafarifki.com)
-- GitHub: [wafarifki](https://github.com/wafarifki)
+- GitHub: [FARILtau72](https://github.com/FARILtau72)
+
+## Credits
+
+- Pembuat pertama kali: [wafarifki/Kartu-Ucapan-Lebaran-2026](https://github.com/wafarifki/Kartu-Ucapan-Lebaran-2026)
+- Modifikator: [FARILtau72](https://github.com/FARILtau72)
 
 ## Lisensi
 
